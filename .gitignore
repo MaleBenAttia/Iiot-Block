@@ -1,0 +1,28 @@
+# Fichiers binaires et installateurs
+*.deb
+*.rpm
+*.exe
+*.msi
+*.zip
+*.tar.gz
+*.tar
+*.tgz
+
+# Binaires InfluxDB/Grafana
+influxd
+grafana-server
+grafana-cli
+
+# Dossiers node_modules (trop lourd, recréable avec npm install)
+node_modules/
+
+# Fichiers de backup inutiles
+*.tar.gz
+*.tar
+
+# Logs
+*.log
+
+# Dossiers de build (recréables)
+build/
+dist/
