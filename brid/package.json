@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@influxdata/influxdb-client": "^1.35.0",
+    "elliptic": "^6.6.1",
+    "mqtt": "^5.15.1",
+    "web3": "^4.16.0"
+  }
+}
